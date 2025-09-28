@@ -28,7 +28,7 @@ const Header = () => {
 
   // submenu handler
   const [openIndex, setOpenIndex] = useState(-1);
-  const handleSubmenu = (index) => {
+  const handleSubmenu = (index: number) => {
     if (openIndex === index) {
       setOpenIndex(-1);
     } else {
@@ -49,6 +49,8 @@ const Header = () => {
       >
         <div className="container">
           <div className="relative -mx-4 flex items-center justify-between">
+            
+            {/* ✅ Fixed Custom Logo Section */}
             <div className="w-60 max-w-full px-4 xl:mr-12">
               <Link
                 href="/"
@@ -56,24 +58,34 @@ const Header = () => {
                   sticky ? "py-5 lg:py-2" : "py-8"
                 } `}
               >
-                <Image
-                  src="/images/logo/logo-2.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
-                  className="w-full dark:hidden"
-                />
-                <Image
-                  src="/images/logo/logo.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
-                  className="hidden w-full dark:block"
-                />
+                <div className="flex items-center">
+                  <div className="bg-primary rounded-lg p-2 mr-3 flex-shrink-0">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="white"
+                      className="w-5 h-5"
+                    >
+                      <path d="M19 8h-2v3h-3v2h3v3h2v-3h3v-2h-3V8zM4 6h5v2h2V6h5l-1 9H9v-3H7v3H5L4 6z"/>
+                    </svg>
+                  </div>
+                  <div className="flex flex-col min-w-0">
+                    <span className="text-lg font-bold text-dark dark:text-white whitespace-nowrap">
+                      NextGenCMC
+                    </span>
+                    <span className="text-xs text-gray-600 dark:text-gray-400 font-medium whitespace-nowrap">
+                      Regulatory Excellence
+                    </span>
+                  </div>
+                </div>
               </Link>
             </div>
+
+            {/* ✅ Navigation + Buttons */}
             <div className="flex w-full items-center justify-between px-4">
               <div>
+                {/* Mobile Menu Button */}
                 <button
                   onClick={navbarToggleHandler}
                   id="navbarToggler"
@@ -96,6 +108,8 @@ const Header = () => {
                     }`}
                   />
                 </button>
+
+                {/* Navbar Menu */}
                 <nav
                   id="navbarCollapse"
                   className={`navbar border-body-color/50 dark:border-body-color/20 dark:bg-dark absolute right-0 z-30 w-[250px] rounded border-[.5px] bg-white px-6 py-4 duration-300 lg:visible lg:static lg:w-auto lg:border-none lg:!bg-transparent lg:p-0 lg:opacity-100 ${
@@ -158,18 +172,20 @@ const Header = () => {
                   </ul>
                 </nav>
               </div>
+
+              {/* Right side buttons */}
               <div className="flex items-center justify-end pr-16 lg:pr-0">
                 <Link
-                  href="/signin"
+                  href="/contact"
                   className="text-dark hidden px-7 py-3 text-base font-medium hover:opacity-70 md:block dark:text-white"
                 >
-                  Sign In
+                  Contact Us
                 </Link>
                 <Link
-                  href="/signup"
+                  href="/services"
                   className="ease-in-up shadow-btn hover:shadow-btn-hover bg-primary hover:bg-primary/90 hidden rounded-xs px-8 py-3 text-base font-medium text-white transition duration-300 md:block md:px-9 lg:px-6 xl:px-9"
                 >
-                  Sign Up
+                  Our Services
                 </Link>
                 <div>
                   <ThemeToggler />

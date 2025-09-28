@@ -1,53 +1,123 @@
-import { Testimonial } from "@/types/testimonial";
 import SectionTitle from "../Common/SectionTitle";
-import SingleTestimonial from "./SingleTestimonial";
-
-const testimonialData: Testimonial[] = [
-  {
-    id: 1,
-    name: "Musharof Chy",
-    designation: "Founder @TailGrids",
-    content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-01.png",
-    star: 5,
-  },
-  {
-    id: 2,
-    name: "Devid Weilium",
-    designation: "Founder @UIdeck",
-    content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-02.png",
-    star: 5,
-  },
-  {
-    id: 3,
-    name: "Lethium Frenci",
-    designation: "Founder @Lineicons",
-    content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-03.png",
-    star: 5,
-  },
-];
 
 const Testimonials = () => {
   return (
     <section className="dark:bg-bg-color-dark bg-gray-light relative z-10 py-16 md:py-20 lg:py-28">
       <div className="container">
         <SectionTitle
-          title="What Our Users Says"
-          paragraph="There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration in some form."
+          title="Professional Qualifications & Expertise"
+          paragraph="Validated pharmaceutical regulatory credentials and specialized training that ensure comprehensive CMC lifecycle management capabilities."
           center
         />
 
         <div className="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
-          {testimonialData.map((testimonial) => (
-            <SingleTestimonial key={testimonial.id} testimonial={testimonial} />
-          ))}
+          
+          {/* MSc Organic Chemistry */}
+          <div className="w-full">
+            <div className="rounded-sm bg-white p-8 shadow-two duration-300 hover:shadow-one dark:bg-dark dark:shadow-three dark:hover:shadow-gray-dark lg:px-5 xl:px-8">
+              <div className="mb-5 flex items-center space-x-1">
+                {[...Array(5)].map((_, i) => (
+                  <svg
+                    key={i}
+                    className="h-5 w-5 fill-yellow-400"
+                    viewBox="0 0 20 20"
+                  >
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <p className="mb-8 border-b border-body-color border-opacity-10 pb-8 text-base leading-relaxed text-body-color dark:border-white dark:border-opacity-10 dark:text-white">
+                Advanced degree in Organic Chemistry providing deep understanding of pharmaceutical chemistry, 
+                synthetic pathways, and analytical methods essential for CMC regulatory submissions.
+              </p>
+              <div className="flex items-center">
+                <div className="mr-4 h-[50px] w-[50px] overflow-hidden rounded-full bg-primary/10 flex items-center justify-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="#2563eb">
+                    <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                  </svg>
+                </div>
+                <div className="w-full">
+                  <h3 className="mb-1 text-lg font-semibold text-dark dark:text-white lg:text-base xl:text-lg">
+                    MSc Organic Chemistry
+                  </h3>
+                  <p className="text-sm text-body-color">Academic Foundation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* 4+ Years Regulatory Experience */}
+          <div className="w-full">
+            <div className="rounded-sm bg-white p-8 shadow-two duration-300 hover:shadow-one dark:bg-dark dark:shadow-three dark:hover:shadow-gray-dark lg:px-5 xl:px-8">
+              <div className="mb-5 flex items-center space-x-1">
+                {[...Array(5)].map((_, i) => (
+                  <svg
+                    key={i}
+                    className="h-5 w-5 fill-yellow-400"
+                    viewBox="0 0 20 20"
+                  >
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <p className="mb-8 border-b border-body-color border-opacity-10 pb-8 text-base leading-relaxed text-body-color dark:border-white dark:border-opacity-10 dark:text-white">
+                Extensive hands-on experience in pharmaceutical regulatory affairs including successful MHRA submissions, 
+                variation management, and lifecycle maintenance across multiple therapeutic areas.
+              </p>
+              <div className="flex items-center">
+                <div className="mr-4 h-[50px] w-[50px] overflow-hidden rounded-full bg-primary/10 flex items-center justify-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="#2563eb">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                  </svg>
+                </div>
+                <div className="w-full">
+                  <h3 className="mb-1 text-lg font-semibold text-dark dark:text-white lg:text-base xl:text-lg">
+                    4+ Years Regulatory Affairs
+                  </h3>
+                  <p className="text-sm text-body-color">Professional Experience</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* MonoeCTD & Software Expertise */}
+          <div className="w-full">
+            <div className="rounded-sm bg-white p-8 shadow-two duration-300 hover:shadow-one dark:bg-dark dark:shadow-three dark:hover:shadow-gray-dark lg:px-5 xl:px-8">
+              <div className="mb-5 flex items-center space-x-1">
+                {[...Array(5)].map((_, i) => (
+                  <svg
+                    key={i}
+                    className="h-5 w-5 fill-yellow-400"
+                    viewBox="0 0 20 20"
+                  >
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <p className="mb-8 border-b border-body-color border-opacity-10 pb-8 text-base leading-relaxed text-body-color dark:border-white dark:border-opacity-10 dark:text-white">
+                Specialized proficiency in MonoeCTD software for eCTD compilation and validation, ensuring 
+                seamless regulatory submissions and faster review processes with MHRA systems.
+              </p>
+              <div className="flex items-center">
+                <div className="mr-4 h-[50px] w-[50px] overflow-hidden rounded-full bg-primary/10 flex items-center justify-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="#2563eb">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"/>
+                  </svg>
+                </div>
+                <div className="w-full">
+                  <h3 className="mb-1 text-lg font-semibold text-dark dark:text-white lg:text-base xl:text-lg">
+                    MonoeCTD & eCTD Expert
+                  </h3>
+                  <p className="text-sm text-body-color">Technical Specialization</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
+
+      {/* Keep the background SVG graphics */}
       <div className="absolute right-0 top-5 z-[-1]">
         <svg
           width="238"
